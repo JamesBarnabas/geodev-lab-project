@@ -1,0 +1,6 @@
+file,status,features
+lokoja_rivers.gpkg,done,105
+lokoja_roads.gpkg,done,4589
+lokoja_settlements.gpkg,done,127
+lokoja_wards.gpkg,done,25
+name.gpkg,failed,

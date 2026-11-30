@@ -69,3 +69,8 @@ MONTH 1 SUMMARY
 - Imported my rasters 
 - Calculated NDVI index for my study area
 - Summarized it per ward. 
+ 
+ #WEEK 13: 
+ - my batch_py is a function that I created to clip all the layers in my folder to the Lokoja boundary. 
+ - The folders include, settlment data, wards data, rivers, and also roads. 
+ - Batch Processing - my_batch.py clips Geopackage layers ina folder to the Lokoja boundary for every file in a folder and logs each run. 

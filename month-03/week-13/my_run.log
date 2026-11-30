@@ -1,0 +1,35 @@
+2026-11-30 15:47:16,955 INFO Skipping boundary file itself: lokoja_boundary.gpkg
+2026-11-30 15:47:17,500 INFO Clipped lokoja_rivers.gpkg: 105 features
+2026-11-30 15:47:19,739 INFO Clipped lokoja_roads.gpkg: 4589 features
+2026-11-30 15:47:20,126 INFO Clipped lokoja_settlements.gpkg: 127 features
+2026-11-30 15:47:20,604 INFO Clipped lokoja_wards.gpkg: 25 features
+2026-11-30 15:48:05,920 INFO Skipping boundary file itself: lokoja_boundary.gpkg
+2026-11-30 15:48:05,922 INFO Skipping lokoja_rivers.gpkg, output already exists
+2026-11-30 15:48:05,923 INFO Skipping lokoja_roads.gpkg, output already exists
+2026-11-30 15:48:05,924 INFO Skipping lokoja_settlements.gpkg, output already exists
+2026-11-30 15:48:05,926 INFO Skipping lokoja_wards.gpkg, output already exists
+2026-11-30 15:50:57,571 INFO Skipping boundary file itself: lokoja_boundary.gpkg
+2026-11-30 15:50:57,573 INFO Skipping lokoja_rivers.gpkg, output already exists
+2026-11-30 15:50:57,574 INFO Skipping lokoja_roads.gpkg, output already exists
+2026-11-30 15:50:57,575 INFO Skipping lokoja_settlements.gpkg, output already exists
+2026-11-30 15:50:57,577 INFO Skipping lokoja_wards.gpkg, output already exists
+2026-11-30 15:50:57,584 INFO Finished 4 files in 0.2 seconds
+2026-11-30 15:52:48,672 INFO Skipping boundary file itself: lokoja_boundary.gpkg
+2026-11-30 15:52:48,894 INFO Clipped lokoja_rivers.gpkg: 105 features
+2026-11-30 15:52:50,057 INFO Clipped lokoja_roads.gpkg: 4589 features
+2026-11-30 15:52:50,259 INFO Clipped lokoja_settlements.gpkg: 127 features
+2026-11-30 15:52:50,556 INFO Clipped lokoja_wards.gpkg: 25 features
+2026-11-30 15:52:50,565 INFO Finished 4 files in 2.1 seconds
+2026-11-30 16:10:41,509 INFO Skipping boundary file itself: lokoja_boundary.gpkg
+2026-11-30 16:10:41,901 INFO Clipped lokoja_rivers.gpkg: 105 features
+2026-11-30 16:10:43,789 INFO Clipped lokoja_roads.gpkg: 4589 features
+2026-11-30 16:10:44,147 INFO Clipped lokoja_settlements.gpkg: 127 features
+2026-11-30 16:10:44,547 INFO Clipped lokoja_wards.gpkg: 25 features
+2026-11-30 16:10:44,556 INFO Finished 4 files in 3.5 seconds
+2026-11-30 16:12:39,748 INFO Skipping boundary file itself: lokoja_boundary.gpkg
+2026-11-30 16:12:40,033 INFO Clipped lokoja_rivers.gpkg: 105 features
+2026-11-30 16:12:41,710 INFO Clipped lokoja_roads.gpkg: 4589 features
+2026-11-30 16:12:42,098 INFO Clipped lokoja_settlements.gpkg: 127 features
+2026-11-30 16:12:42,464 INFO Clipped lokoja_wards.gpkg: 25 features
+2026-11-30 16:12:42,470 ERROR Failed on name.gpkg: 'data\raw\lokoja_layers\name.gpkg' not recognized as being in a supported file format.; It might help to specify the correct driver explicitly by prefixing the file path with '<DRIVER>:', e.g. 'CSV:path'.
+2026-11-30 16:12:42,478 INFO Finished 5 files in 3.0 seconds
